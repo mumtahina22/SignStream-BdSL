@@ -1,0 +1,33 @@
+{
+ "split": "test",
+ "signers": [
+  "U4",
+  "U8"
+ ],
+ "isolated": {
+  "top1": 0.9137931034482759,
+  "top5": 0.975705329153605
+ },
+ "per_signer_top1": {
+  "U4": 0.8901098901098901,
+  "U8": 0.9374021909233177
+ },
+ "robustness": {
+  "mirror (selfie camera / left-handed)": 0.9098746081504702,
+  "camera at 10 fps": 0.9114420062695925,
+  "far from camera (0.6x size)": 0.9122257053291536,
+  "phone tilted 12 deg": 0.9137931034482759,
+  "hand tracking lost 15% of frames": 0.9043887147335423
+ },
+ "streaming": {
+  "word_recall": 0.9375,
+  "word_precision": 0.9278350515463918,
+  "top3_hit": 0.96875,
+  "median_latency_s": 0.40949818710949515,
+  "false_words_per_min_idle": 0.0
+ },
+ "personalisation": {
+  "before": 0.9137554585152838,
+  "after": 0.9224890829694323
+ }
+}
